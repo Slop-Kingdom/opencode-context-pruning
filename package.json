@@ -1,0 +1,61 @@
+{
+  "name": "opencode-context-pruning",
+  "version": "0.1.0",
+  "description": "OpenCode 2 plugin that keeps long sessions inside the context window: the agent compresses finished parts of the conversation into its own summaries, duplicate and failed tool output is pruned automatically, and nothing the plugin adds can leak into replies. Zero runtime dependencies.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-v2",
+    "opencode2",
+    "context-window",
+    "context-pruning",
+    "context-management",
+    "compression",
+    "tokens",
+    "ai-agent",
+    "coding-agent",
+    "llm"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./server.ts",
+  "exports": {
+    ".": "./server.ts",
+    "./server": "./server.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "server.ts",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Slop-Kingdom/opencode-context-pruning.git"
+  },
+  "homepage": "https://github.com/Slop-Kingdom/opencode-context-pruning#readme",
+  "bugs": {
+    "url": "https://github.com/Slop-Kingdom/opencode-context-pruning/issues"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.4.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.4.1",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.0"
+  }
+}
